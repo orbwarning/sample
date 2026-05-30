@@ -1,0 +1,8 @@
+/.resource_order
+*.resource_order
+/AssetCache/
+/Cache/
+/DerivedData/
+*.win
+*.zip
+*.yyz

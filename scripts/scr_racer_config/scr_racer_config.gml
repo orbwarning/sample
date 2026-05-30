@@ -1,0 +1,36 @@
+/// @function racer_config()
+/// @description Tunable constants for the 2.5D racer template.
+function racer_config() {
+    return {
+        screen_w: 960,
+        screen_h: 540,
+        road_width: 2200,
+        camera_depth: 0.84,
+        camera_height: 980,
+        draw_distance: 190,
+        segment_length: 180,
+        rumble_length: 3,
+        lanes: 3,
+        field_of_view: 100,
+        max_speed: 8200,
+        acceleration: 86,
+        braking: 160,
+        deceleration: 42,
+        offroad_deceleration: 108,
+        steering: 0.035,
+        centrifugal: 0.30,
+        lap_length: 420,
+        horizon_ratio: 0.42,
+        hud_color: c_white,
+        sky_top: make_color_rgb(58, 148, 232),
+        sky_bottom: make_color_rgb(255, 196, 115),
+        grass_light: make_color_rgb(36, 166, 66),
+        grass_dark: make_color_rgb(30, 132, 55),
+        road_light: make_color_rgb(110, 110, 118),
+        road_dark: make_color_rgb(86, 86, 94),
+        rumble_light: make_color_rgb(245, 244, 230),
+        rumble_dark: make_color_rgb(210, 42, 42),
+        lane_light: make_color_rgb(245, 245, 210),
+        lane_dark: make_color_rgb(95, 95, 105),
+    };
+}

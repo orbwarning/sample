@@ -1,0 +1,14 @@
+{
+  "$GMFolder":"v1",
+  "%Name":"Rooms",
+  "children":[
+    {"name":"rm_race","path":"rooms/rm_race/rm_race.yy",},
+  ],
+  "filterType":"GMRoom",
+  "folderName":"Rooms",
+  "isDefaultView":false,
+  "localisedFolderName":"ResourceTree_Rooms",
+  "name":"Rooms",
+  "resourceType":"GMFolder",
+  "resourceVersion":"2.0",
+}
