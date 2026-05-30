@@ -1,0 +1,36 @@
+{
+  "$GMProject":"v1",
+  "%Name":"OutRun25DTemplate",
+  "AudioGroups":[
+    {"$GMAudioGroup":"","%Name":"audiogroup_default","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0",},
+  ],
+  "configs":{
+    "children":[],
+    "name":"Default",
+  },
+  "defaultScriptType":1,
+  "Folders":[
+    {"$GMFolder":"","%Name":"Scripts","folderPath":"folders/Scripts.yy","name":"Scripts","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
+  ],
+  "IncludedFiles":[],
+  "MetaData":{
+    "IDEVersion":"2026.0.0.0",
+  },
+  "name":"OutRun25DTemplate",
+  "resources":[
+    {"id":{"name":"scr_racer_config","path":"scripts/scr_racer_config/scr_racer_config.yy",},},
+    {"id":{"name":"scr_racer_math","path":"scripts/scr_racer_math/scr_racer_math.yy",},},
+    {"id":{"name":"scr_racer_render","path":"scripts/scr_racer_render/scr_racer_render.yy",},},
+    {"id":{"name":"obj_racer_controller","path":"objects/obj_racer_controller/obj_racer_controller.yy",},},
+    {"id":{"name":"rm_race","path":"rooms/rm_race/rm_race.yy",},},
+  ],
+  "RoomOrderNodes":[
+    {"roomId":{"name":"rm_race","path":"rooms/rm_race/rm_race.yy",},},
+  ],
+  "TextureGroups":[
+    {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0", "targets":-1,},
+  ],
+  "version":"1.6",
+}

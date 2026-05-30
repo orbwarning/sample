@@ -1,0 +1,4 @@
+*.yy text eol=lf linguist-generated=true
+*.yyp text eol=lf
+*.gml text eol=lf
+*.resource_order text eol=lf

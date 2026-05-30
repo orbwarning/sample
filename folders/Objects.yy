@@ -1,0 +1,14 @@
+{
+  "$GMFolder":"v1",
+  "%Name":"Objects",
+  "children":[
+    {"name":"obj_racer_controller","path":"objects/obj_racer_controller/obj_racer_controller.yy",},
+  ],
+  "filterType":"GMObject",
+  "folderName":"Objects",
+  "isDefaultView":false,
+  "localisedFolderName":"ResourceTree_Objects",
+  "name":"Objects",
+  "resourceType":"GMFolder",
+  "resourceVersion":"2.0",
+}

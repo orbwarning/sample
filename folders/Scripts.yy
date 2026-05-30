@@ -1,0 +1,16 @@
+{
+  "$GMFolder":"v1",
+  "%Name":"Scripts",
+  "children":[
+    {"name":"scr_racer_config","path":"scripts/scr_racer_config/scr_racer_config.yy",},
+    {"name":"scr_racer_math","path":"scripts/scr_racer_math/scr_racer_math.yy",},
+    {"name":"scr_racer_render","path":"scripts/scr_racer_render/scr_racer_render.yy",},
+  ],
+  "filterType":"GMScript",
+  "folderName":"Scripts",
+  "isDefaultView":false,
+  "localisedFolderName":"ResourceTree_Scripts",
+  "name":"Scripts",
+  "resourceType":"GMFolder",
+  "resourceVersion":"2.0",
+}
